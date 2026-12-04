@@ -5,84 +5,74 @@ body {
 
 h1 {
     text-align: center;
-    font-family:Arial, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 32px;
 }
 
 a {
     color: #000;
     text-decoration: none;
-    font-family:Arial, sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 p {
-   font-size: 25px;
-   font-family:Arial, sans-serif;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    text-align: center;
 }
 
-img{
-  width:100%;
+img {
+    width: 100%;
 }
 
-
-p{
-  text-align:center;
-}
-
-div img{
-    width:150px;
+div img {
+    width: 150px;
     height: 150px;
-    display:block;
-    margin:auto;
+    display: block;
+    margin: auto;
 }
 
-div{
-  display: inline-block;
-  width: 24%;
-  margin: 5px;
-  padding: 2px;
+div {
+    display: block;
+    width: 100%;
+    margin: 5px;
+    padding: 2px;
 }
 
+/* Tablet View */
+@media screen and (min-width: 772px) {
+    div {
+        display: inline-block;
+        width: 45%;
+    }
 
+    img {
+        max-height: 30vh;
+    }
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+/* Large Screen View */
+@media screen and (min-width: 998px) {
+    div {
+        width: 30%;
+    }
+}
 
 /* 
 main {
     border: 5px #000 solid;
     margin: 10px;
 }
- */
-/* 
+*/
 
+/* 
 .container {
     display: grid;
     grid-template-columns: 1fr;
     justify-items: center;
 }
- */
+*/
+
 /* img{
     width: 200px;
     height: 200px;
@@ -98,13 +88,14 @@ main {
 } */
 
 /* 
-
 .label {
     display: none;
     position: absolute;
     top: 40%;
     left: 40%;
-} */
+}
+*/
+
 /* 
 .button {
     display: inline-block;
@@ -112,24 +103,28 @@ main {
     padding: 5px;
     border-radius: 25px;
 }
- */
+*/
+
 /* 
 .button:hover {
     background-color:#fff;
-} */
+}
+*/
 
 /* 
 footer {
     display: flex;
     justify-content: center;
-} */
+}
+*/
 
 /* 
 header {
     border-radius: 5px;
     border: 5px #000 solid;
     margin: 10px;
-} */
+}
+*/
 
 /* 
 .label {
@@ -137,8 +132,11 @@ header {
     position: absolute;
     top: 40%;
     left: 40%;
-} */
+}
+*/
+
 /* 
 .child:hover .label {
     display: block;
-} */
+}
+*/
